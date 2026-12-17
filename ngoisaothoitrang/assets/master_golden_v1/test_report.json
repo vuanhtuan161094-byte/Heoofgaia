@@ -1,0 +1,24 @@
+{
+  "browser": "Chromium",
+  "backgrounds": 3,
+  "page_errors": [],
+  "asset_hashes_verified": 14,
+  "canvas": [
+    1024,
+    1536
+  ],
+  "bbox": [
+    292,
+    27,
+    718,
+    1495
+  ],
+  "main_component_pixels": 295246,
+  "other_component_pixels": 0,
+  "runtime_sha256": {
+    "light": "c8770d8dc99c3bea236840da19e57d20e9adcedb305bff672e92badbc218cd3f",
+    "neutral": "47d1b4503b91b5456ad2659c6f763a513030d0ba2c6e7a3da224b820b5acecde",
+    "dark": "77c7e6d5bc2003cc24aba76bb8d7304de877a1cbbb007b88eb8fcfaf7c8f7dca"
+  },
+  "status": "technical checks passed; visual and garment fit pending"
+}

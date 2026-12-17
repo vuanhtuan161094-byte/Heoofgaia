@@ -1,0 +1,136 @@
+{
+  "source_sha256": "a817163c4319c488e9ec5c908617cd2608e398f4427cf04a7cd24694a8d46c2a",
+  "source_canvas": [
+    1024,
+    1535
+  ],
+  "canvas": [
+    1024,
+    1536
+  ],
+  "padding_bottom_px": 1,
+  "resampling": false,
+  "geometry_transform": "identity",
+  "style": "Luxury Manhwa Couture",
+  "gate": "VISUAL_REVIEW_PENDING",
+  "anchors": {
+    "head_top": [
+      509,
+      27
+    ],
+    "chin": [
+      508,
+      206
+    ],
+    "ear_image_left": [
+      443,
+      140
+    ],
+    "ear_image_right": [
+      574,
+      140
+    ],
+    "eye_image_left_est": [
+      478,
+      116
+    ],
+    "eye_image_right_est": [
+      538,
+      116
+    ],
+    "mouth_est": [
+      508,
+      175
+    ],
+    "neck_base": [
+      508,
+      258
+    ],
+    "shoulder_image_left": [
+      381,
+      269
+    ],
+    "shoulder_image_right": [
+      630,
+      269
+    ],
+    "waist_image_left": [
+      432,
+      480
+    ],
+    "waist_image_right": [
+      581,
+      480
+    ],
+    "hip_image_left": [
+      360,
+      650
+    ],
+    "hip_image_right": [
+      652,
+      650
+    ],
+    "elbow_image_left": [
+      367,
+      493
+    ],
+    "elbow_image_right": [
+      642,
+      493
+    ],
+    "wrist_image_left": [
+      324,
+      691
+    ],
+    "wrist_image_right": [
+      687,
+      691
+    ],
+    "knee_image_left": [
+      458,
+      960
+    ],
+    "knee_image_right": [
+      549,
+      960
+    ],
+    "ankle_image_left": [
+      423,
+      1354
+    ],
+    "ankle_image_right": [
+      525,
+      1354
+    ],
+    "foot_image_left": [
+      420,
+      1488
+    ],
+    "foot_image_right": [
+      528,
+      1488
+    ]
+  },
+  "anchor_note": "manual estimates; image left/right; blank-face anchors estimated",
+  "occlusion_note": "approximate body-zone masks only; per-item occlusion not validated; bikini baked in",
+  "alpha_method": "green key with nearest core color edge estimate",
+  "opaque_pixels": 279300,
+  "partial_alpha_pixels": 18949,
+  "transparent_pixels": 1274615,
+  "assets": {
+    "master_body.png": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+    "body_alpha.png": "fb64cc41c791aa29c0e15bee355af581d6d7a0e854b6859d39dc04d7ce70cc74",
+    "body_mask.png": "ae418b843e2091771aa4f6d5f83d18c7a97b53a2d3f1d7d78338bcc9fd4e5a75",
+    "anchors.png": "37647683ea05eb45da1b202c1b62a086cb3d5f1743530df3c438cb7d7946f284",
+    "before_neutral.png": "6c64b2f8527bb40e1db9ef9135d70cd0e856d78391ad3151a07ee11881655bbb",
+    "zone_head.png": "39001ce577cdcf9c3cc6ae03756bbb6dd0f8a98e0a1147c1335edbf7c8d62c2f",
+    "zone_torso.png": "7d469fc252ffffa332bc57c5bb8765d3557b05e4a765b5f67fda83bf80125453",
+    "zone_lower.png": "277abec668492e4c998fcaec0d43430d36412cec74ace464d2bef32883188881",
+    "zone_feet.png": "9942b3d35af9f48be2bcb01057572ae9ca0a4f42fee5ff7fd58faf1e41a3d965",
+    "zone_arms.png": "03f8eae8f501c9eb3566aee0884b54d1be96d9183762f1a47dafac3718008969",
+    "zone_arm_right.png": "71102c9e523846332eb801503bfc0adf1bf8f3255439f65203485e6b9566e61b",
+    "preview_light.png": "ed619821ba8837800226337a6da405f5ab1c3e540819b97f130106724995fc7e",
+    "preview_neutral.png": "afa4b36dc164b0c526ae91a0cea201bb91650ad303a16eecd93dc51a9e83312f",
+    "preview_dark.png": "b3c33dcd4a639baedab76432ee8d72c45e21e8350bd36344c2e741e5340a62e6"
+  }
+}

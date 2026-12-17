@@ -1,0 +1,32 @@
+{
+  "gate": "VISUAL_REVIEW_PENDING",
+  "bodyPose": "owner selected source; geometry unchanged",
+  "sourceSha256": "a817163c4319c488e9ec5c908617cd2608e398f4427cf04a7cd24694a8d46c2a",
+  "rgbaSha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "localChecks": {
+    "backgrounds": 3,
+    "assetHashes": 14,
+    "pageErrors": 0
+  },
+  "gitBlobs": {
+    "source.webp": "2c8a9a50b1580329fd8f425544b343dfc738fd64",
+    "build.py": "52c99030c959e9cd40514baac709ebfe4a8ec654",
+    "test.py": "de57db7728e5bb359115085233a01b89fa9e45a7",
+    "manifest.json": "f5ba36c4841a637531f6b281080a5cb0fa05b276",
+    "test_report.json": "ff626a106018563c0ddfb6549d3838cba5757ea7",
+    "README.md": "1b44d9d516be60add97bacb8b9e2cca5b1329b81",
+    "requirements.txt": "21b189a6f56957f9810651c81f70c9a836a88980",
+    "body_alpha.png": "f044967513ad2e0b842cf559aa172e98058813af",
+    "body_mask.png": "23c4c2344e89156e98b261fa4b314d8dd1d32d60",
+    "runtime_comparison.jpg": "701a5b1a723e03210f153c77d67effc04b00d3e2",
+    "zone_arm_right.png": "b40dc0bac0b839738de379f7f9d69ba27aba978a",
+    "zone_arms.png": "7b1edccb5f94daaa052155cc44c54cb3b4592173",
+    "zone_feet.png": "4d577b89150a7db25b90abe892506eb3d77c6e82",
+    "zone_head.png": "e62f6a796ec8777b054303ae4e701492ec87a13e",
+    "zone_lower.png": "168a806240b58859831c08c7a925e495e04c72cf",
+    "zone_torso.png": "773a3ad7069e0d7d1966d6fe6daabc6aeaf332d3",
+    "master_body.png": "28385bf06d59edd9148c17444fbb6542b15a65db",
+    "index.html": "f7c6b083cd8151693c8fd157a34763273ffe700a"
+  },
+  "limits": "Bikini baked in; body-zone masks not final per-item occlusion; facial anchors estimated; previews reproducible via build.py. Historical V2/V3 not imported."
+}
