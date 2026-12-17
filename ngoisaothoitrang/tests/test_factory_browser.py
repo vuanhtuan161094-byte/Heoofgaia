@@ -55,7 +55,9 @@ class FactoryBrowser(unittest.TestCase):
             wait("document.querySelector('output').textContent.includes('1 món')")
             self.assertGreater(js("return document.querySelector('canvas').getContext('2d').getImageData(443,140,1,1).data[3]"),0)
             js("document.getElementById('qa').click()")
-            wait("document.querySelector('pre').textContent.includes('pass')")
+            wait("document.querySelector('pre').textContent.includes('Đạt 1 / 1')")
+            self.assertTrue(js("return document.querySelector('article').getBoundingClientRect().bottom <= innerHeight+2"))
+            self.assertTrue(js("const c=document.querySelector('canvas').getBoundingClientRect(), s=document.getElementById('stage').getBoundingClientRect();return c.top+127*c.height/1536>s.top && c.top+204*c.height/1536<s.bottom"))
             if os.getenv('GITHUB_ACTIONS')=='true':
                 proof=ROOT/'build/proof'
                 proof.mkdir(parents=True,exist_ok=True)

@@ -138,3 +138,17 @@ class Factory(unittest.TestCase):
         self.assertEqual(files[0]['sha256'],sha(SAMPLE.parent/'sapphire.png'))
         with zipfile.ZipFile(io.BytesIO(api.bundle('earrings','test',self.root/'refs'))) as z:
             self.assertIn('reference.png',z.namelist())
+
+    def test_atlas_multiple_pages(self):
+        from atlas_builder import pack
+        one=self.sample()
+        self.job['id']='second'
+        two=self.sample()
+        out=self.root/'pages'
+        self.job['id']='third'
+        three=self.sample()
+        a=pack([one,two,three],out,limit=170)
+        self.assertEqual(len(a['pages']),2)
+        self.assertEqual([s['page'] for s in a['sprites']],[0,0,1])
+        for page in a['pages']:
+            self.assertEqual(sha(out/page['file']),page['sha256'])

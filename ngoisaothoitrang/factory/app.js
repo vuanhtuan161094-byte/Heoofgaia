@@ -172,7 +172,13 @@ async function init(){
   action('clear',async()=>{selected.clear();await refresh();await draw('wear')});
   action('qa',async()=>{
     if(!selected.size)throw Error('Chọn món trong kho');
-    $('report').textContent=JSON.stringify(await api('qa',{keys:[...selected]}),null,2);
+    const q=await api('qa',{keys:[...selected]});
+    const names={'slot conflict':'Xung đột danh mục','eye family mismatch':'Sai họ mắt','required item missing':'Thiếu món đi kèm','item conflict':'Xung đột món'};
+    const lines=['Đạt '+(q.counts.pass||0)+' / '+q.tested+' tổ hợp'+(q.truncated?' · Đã giới hạn':'')];
+    for(const [reason,total] of Object.entries(q.counts))if(reason!=='pass'){
+      lines.push((names[reason]||reason)+' × '+total+' · '+q.examples[reason].join(', '))
+    }
+    $('report').textContent=lines.join('\n');
     status('Đã kiểm tra quy tắc tương thích.')
   });
   action('export',()=>download('export',{keys:[...selected]},'candidates.zip'));

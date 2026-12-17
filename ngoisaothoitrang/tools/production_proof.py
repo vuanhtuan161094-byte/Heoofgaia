@@ -6,6 +6,7 @@ from reference_builder import build,load_contract,MASTER
 from asset_compiler import compile_asset
 from asset_validator import validate_item,compatible
 from atlas_builder import pack
+from factory_package import package
 def run(out):
     out=Path(out);out.mkdir(parents=True,exist_ok=True);c=load_contract()
     refs=build(out/'refs')
@@ -23,6 +24,7 @@ def run(out):
     for _,p in all_layers:im.alpha_composite(Image.open(p))
     im.save(out/'fixture_composite.png')
     report={'references':len(refs),'compiledSyntheticItems':len(items),'atlasSprites':len(atlas['sprites']),'atlasPages':len(atlas['pages']),'artGate':'OPEN','fixtures':'geometric shapes only; not commercial assets','browser':'not run'}
+    report['factoryPackageSha256']=package(out/'Fashion-Asset-Factory.zip')
     (out/'report.json').write_text(json.dumps(report,indent=2));return report
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--out',required=True);a=p.parse_args();print(json.dumps(run(a.out)))
