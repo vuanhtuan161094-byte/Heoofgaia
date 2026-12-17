@@ -1,0 +1,106 @@
+[
+  {
+    "id": "openai-harness",
+    "url": "https://openai.com/index/harness-engineering/",
+    "domain": "harness",
+    "status": "adopted-principles",
+    "use": "short map, progressive context, executable checks",
+    "license": "reference article"
+  },
+  {
+    "id": "agent-skills",
+    "url": "https://agentskills.io/specification",
+    "domain": "harness",
+    "status": "adopted-principles",
+    "use": "SKILL.md frontmatter and scoped loading",
+    "license": "specification"
+  },
+  {
+    "id": "vercel-skills",
+    "url": "https://github.com/vercel-labs/skills",
+    "domain": "discovery",
+    "status": "review-before-install",
+    "use": "discover by task; inspect upstream and pin version",
+    "license": "verify before installation"
+  },
+  {
+    "id": "see-through",
+    "url": "https://github.com/shitagaki-lab/see-through",
+    "domain": "decomposition",
+    "status": "optional-evaluation",
+    "use": "semantic layers and hidden region recovery",
+    "license": "verify code and model terms separately"
+  },
+  {
+    "id": "paper-doll-studio",
+    "url": "https://github.com/KhurrumAli1997/paper-doll-studio",
+    "domain": "fitting",
+    "status": "optional-evaluation",
+    "use": "fixed-canvas mask and clothing workflow",
+    "license": "verify code and model terms separately"
+  },
+  {
+    "id": "pixeldoll",
+    "url": "https://github.com/Shilo/PixelDoll",
+    "domain": "runtime",
+    "status": "adopted-principles",
+    "use": "slot/anchor/export design; no PixelLab API",
+    "license": "MIT reported; verify pinned revision before reuse"
+  },
+  {
+    "id": "live2d-material",
+    "url": "https://docs.live2d.com/en/cubism-editor-manual/divide-the-material/",
+    "domain": "decomposition",
+    "status": "adopted-principles",
+    "use": "front-view hair layers and hidden-region material separation; no rig",
+    "license": "reference only"
+  },
+  {
+    "id": "pymatting",
+    "url": "https://github.com/pymatting/pymatting",
+    "domain": "alpha",
+    "status": "optional-evaluation",
+    "use": "trimap/alpha evaluation on CPU",
+    "license": "verify pinned revision"
+  },
+  {
+    "id": "playwright",
+    "url": "https://github.com/microsoft/playwright",
+    "domain": "runtime",
+    "status": "adopted-principles",
+    "use": "real browser screenshots; use locally available Chromium",
+    "license": "verify pinned revision"
+  },
+  {
+    "id": "paperbuddy",
+    "url": "https://github.com/JLChnToZ/paperbuddy",
+    "domain": "runtime",
+    "status": "optional-evaluation",
+    "use": "2D paper doll editor architecture",
+    "license": "verify pinned revision"
+  },
+  {
+    "id": "nikki-info",
+    "url": "https://ln.nikkis.info/",
+    "domain": "fashion",
+    "status": "reference-only",
+    "use": "taxonomy, not game asset or trademark reuse",
+    "license": "reference only"
+  },
+  {
+    "id": "comfyui-see-through",
+    "url": "https://github.com/jtydhr88/ComfyUI-See-through",
+    "domain": "decomposition",
+    "status": "optional-evaluation",
+    "use": "batch workflow only if GPU available",
+    "license": "verify code/model terms"
+  },
+  {
+    "id": "qwen-layered",
+    "url": "https://github.com/QwenLM/Qwen-Image-Layered",
+    "domain": "decomposition",
+    "status": "optional-evaluation",
+    "use": "compare separated layers with exact geometry",
+    "license": "verify code/model terms"
+  }
+]

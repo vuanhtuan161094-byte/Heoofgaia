@@ -1,0 +1,130 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "origin": "top-left",
+  "alpha": "straight RGBA sRGB",
+  "status": "candidate, not locked",
+  "style": "Luxury Manhwa Couture",
+  "groups": {
+    "B01": [
+      "body",
+      "head",
+      "ears",
+      "arms",
+      "legs",
+      "feet",
+      "skin_tone"
+    ],
+    "F01": [
+      "eyes",
+      "iris",
+      "brows",
+      "lashes",
+      "nose",
+      "lips",
+      "expression"
+    ],
+    "M01": [
+      "eyeshadow",
+      "eyeliner",
+      "blush",
+      "lipstick",
+      "foundation",
+      "face_art"
+    ],
+    "H01": [
+      "hair_front",
+      "hair_back",
+      "hair_left",
+      "hair_right",
+      "hair_tie"
+    ],
+    "C01": [
+      "underlayer",
+      "top",
+      "pants",
+      "skirt",
+      "dress",
+      "coat",
+      "cape",
+      "hosiery",
+      "shoes"
+    ],
+    "A01": [
+      "hat",
+      "crown",
+      "hairpin",
+      "veil",
+      "headband"
+    ],
+    "A02": [
+      "earrings",
+      "necklace",
+      "ring",
+      "bracelet_left",
+      "bracelet_right",
+      "anklet"
+    ],
+    "A03": [
+      "glasses",
+      "face_cover",
+      "scarf",
+      "belt",
+      "gloves",
+      "bag",
+      "brooch"
+    ],
+    "A04": [
+      "tattoo",
+      "wings",
+      "tail",
+      "held_left",
+      "held_right"
+    ],
+    "V01": [
+      "background",
+      "foreground",
+      "vfx"
+    ]
+  },
+  "requiredAssetFields": [
+    "id",
+    "slot",
+    "bodyVersion",
+    "pose",
+    "layers",
+    "sourceSha256"
+  ],
+  "conflicts": [
+    [
+      "dress",
+      "top"
+    ],
+    [
+      "dress",
+      "skirt"
+    ],
+    [
+      "dress",
+      "pants"
+    ],
+    [
+      "pants",
+      "skirt"
+    ]
+  ],
+  "zOrder": {
+    "background": 0,
+    "wings": 5,
+    "hair_back": 10,
+    "body": 20,
+    "face": 40,
+    "clothing": 45,
+    "earrings": 50,
+    "hair_front": 60,
+    "foreground": 90
+  },
+  "anchorsStatus": "prior candidate anchors require remeasurement; see imported proof"
+}
