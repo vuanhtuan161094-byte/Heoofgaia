@@ -1,3 +1,13 @@
+# AP03-R — Modular Face Production Reset · 2026-12-17
+**Owner rejected AP03 source art.** AP03 is not approved and must not be used as the golden face or expanded into variants. Preserve existing files as rejected evidence; do not modify or regenerate Master Body.
+## Next production gate
+Beauty First: original Luxury Manhwa Couture adult female face; elegant eyes, fine crisp linework, luminous neutral-warm peach skin compatibility, refined lips and natural shading. Produce a new visual target and author actual independent feature art rather than treating feathered donor skin crops as modular assets. Use existing Fashion Skill Harness V2; no new studio.
+- Lock body 1024×1536, SHA-256 eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6. Eye centers (478,116), (538,116); mouth (509,172) provisional, not a new global anchor.
+- Independent RGBA brow pair, sclera/aperture, full iris pair with pupil/highlights, lid/crease, separate lash/liner, nose shading, lips, blush. Author complete iris artwork before clipping by aperture. No donor skin rectangles; shading/makeup must be transparent and compatible with body. Preserve z-order and existing schema; new role support only if actually needed.
+- First approve assembled beauty target, then actual layer isolation and canonical registration; verify on immutable Master Body in Chromium. Cross-fit against second genuinely different variant before bulk production. Do not claim a concept sheet is production PNGs or that visual acceptance follows from tests.
+- No body edits, bulk production, gameplay, paid API, Codex Cloud, main merge, or changes to legacy game.
+## Historical rejected AP03 checkpoint
 # AP03 Golden Face candidate — visual gate OPEN
 One native 1254x1254 source close-up; original body unchanged. assets/ap03_golden_face contains original source, seven real canonical PNGs, two aperture masks, six specs, local Chromium comparison, extraction/runtime code, report. Local 48/48 valid toggles; no outside-face pixel change; three provisional landmark residual max 0.19 px. CI test_ap03 uses actual V2 compiler, validator and atlas; verify its result before claiming pass. Original source and PNGs are committed. No bulk production.
 Limitations: lashes/eyeliner integrated with lid, visible iris only, reconstructed sclera, source-skin patches, provisional mouth (509,172), no real cross-family fit, no user art acceptance. Next: review actual canonical face on body; if accepted, approve landmark candidate and tackle independent lash/iris with second compatible variant before AP04 Golden Hair. No new body render, gameplay, Codex Cloud, paid API or old game edits.
+
