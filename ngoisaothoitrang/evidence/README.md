@@ -1,2 +1,2 @@
 # Evidence
-Prior local Avatar V2 archive is not committed here; import using tools/import_proof.py. Art and exact geometry remain OPEN. Never confuse generated infographic with browser screenshot.
+The original local Avatar V2 and new Master V3 binary archives have not been transferred to GitHub. Their checksums and limitations are in master_reconstruction_v3.json. Verify with python tools/verify_master_archive.py /path/to/<archive>. V2 import remains supported by import_proof.py. V3 includes its actual build.py, PNGs, HTML, test.py, and runtime screenshots. Do not infer image quality from archive or CI checks.

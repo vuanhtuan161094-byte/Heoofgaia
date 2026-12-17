@@ -1,0 +1,47 @@
+{
+  "gate": "EXACT MASTER BODY RECONSTRUCTION",
+  "status": "OPEN",
+  "referenceSha256": "5684aa901748b6a8a253575eb7284954b43f7cd253d904e11fb2c63f9e1811eb",
+  "v2": {
+    "archive": "avatar_v2_technical_proof.zip",
+    "archiveSha256": "530c3bf76c80562ea1ce750bf0329d789a22b1860f9120e140958bd41a98c4a7",
+    "localVerifiedAssets": 10,
+    "bytesInGit": false
+  },
+  "v3": {
+    "archive": "master_exact_v3.zip",
+    "archiveSha256": "22facfd0da29484b248d0fbf5620952892be63be324a98e517483b3264694ea7",
+    "manifestSha256": "8505c9b3bdd78021f2f8179ea8f495e0c276425fcea948b6f620ea508f5ec4ee",
+    "canvas": [
+      1024,
+      1536
+    ],
+    "assets": {
+      "footwear_v1_patch": "ada4581198044b09f51bc2acf5b81c0c1c22a6247ff12c822b61e1f39bd27757",
+      "body_candidate": "dc9e304620addf88099e4f521ee5edfa44a818d5a7b2f1326865fbf80cef3d1b",
+      "eyes": "f8e3e4dcc501dddd444e1682857f75942d80f1bb74b91cd9707da25b3024472f",
+      "brows": "0f434ff55717aac5815bbe471845e243eabbe4af6264257cac0f7723f9f339a8",
+      "mouth": "980c6d6c45e54a42d289375bececbb15091e7a72ca820caba45d59383791d3d8",
+      "hair_back": "7cd343069d62f30ca25b94e1df8e0d0e27aab26c33296debaca777c99dbf5f7e",
+      "hair_front": "aba7d5360cb96e5db59a249ba995555be0190a717667f2f61278c220a4f1a3d8",
+      "earrings": "c7d7683e5917c37f0ed2be5f47574a208cf305bb620ad786618660d45818a782"
+    },
+    "protectedLegPixels": 73358,
+    "protectedLegPixelsExact": 73358,
+    "localChromium": {
+      "combinations": 64,
+      "uniqueHashes": 64,
+      "pageErrors": 0,
+      "method": "set_content on actual standalone HTML"
+    },
+    "bytesInGit": false
+  },
+  "limitations": [
+    "V1 hidden torso and head geometry not observable; donor reconstruction estimated, not exact.",
+    "Hair layers contain visible V1 regions only; hidden hair missing.",
+    "Face patches include surrounding skin; no independent iris/lash.",
+    "Footwear patch includes foot and shoe; base has incomplete feet without patch.",
+    "Wrist and edge seams remain; fixed blue technical bodysuit.",
+    "No artwork acceptance; binary archives remain outside Git."
+  ]
+}
