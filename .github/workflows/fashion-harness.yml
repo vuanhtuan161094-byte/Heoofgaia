@@ -1,0 +1,23 @@
+name: Fashion Harness
+on:
+  push:
+    branches: [feature/ngoisaothoitrang]
+    paths: ['ngoisaothoitrang/**', '.github/workflows/fashion-harness.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contract:
+    if: github.ref == 'refs/heads/feature/ngoisaothoitrang'
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ngoisaothoitrang
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ngoisaothoitrang
+          fetch-depth: 1
+      - run: python3 tools/harness.py check
+      - run: python3 -m unittest discover -s tests
+      - run: node tests/layers.test.mjs

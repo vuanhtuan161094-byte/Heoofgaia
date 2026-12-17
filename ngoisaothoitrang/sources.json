@@ -13,7 +13,10 @@
     "domain": "harness",
     "status": "adopted-principles",
     "use": "SKILL.md frontmatter and scoped loading",
-    "license": "specification"
+    "license": "specification",
+    "githubReportedLicense": "Apache-2.0 (spec repository)",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "vercel-skills",
@@ -21,7 +24,10 @@
     "domain": "discovery",
     "status": "review-before-install",
     "use": "discover by task; inspect upstream and pin version",
-    "license": "verify before installation"
+    "license": "verify before installation",
+    "githubReportedLicense": "MIT",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "see-through",
@@ -29,7 +35,10 @@
     "domain": "decomposition",
     "status": "optional-evaluation",
     "use": "semantic layers and hidden region recovery",
-    "license": "verify code and model terms separately"
+    "license": "verify code and model terms separately",
+    "githubReportedLicense": "Apache-2.0",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "paper-doll-studio",
@@ -37,7 +46,10 @@
     "domain": "fitting",
     "status": "optional-evaluation",
     "use": "fixed-canvas mask and clothing workflow",
-    "license": "verify code and model terms separately"
+    "license": "verify code and model terms separately",
+    "githubReportedLicense": "NOASSERTION",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "pixeldoll",
@@ -45,7 +57,10 @@
     "domain": "runtime",
     "status": "adopted-principles",
     "use": "slot/anchor/export design; no PixelLab API",
-    "license": "MIT reported; verify pinned revision before reuse"
+    "license": "MIT reported; verify pinned revision before reuse",
+    "githubReportedLicense": "MIT",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "live2d-material",
@@ -61,7 +76,10 @@
     "domain": "alpha",
     "status": "optional-evaluation",
     "use": "trimap/alpha evaluation on CPU",
-    "license": "verify pinned revision"
+    "license": "verify pinned revision",
+    "githubReportedLicense": "MIT",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "playwright",
@@ -69,7 +87,10 @@
     "domain": "runtime",
     "status": "adopted-principles",
     "use": "real browser screenshots; use locally available Chromium",
-    "license": "verify pinned revision"
+    "license": "verify pinned revision",
+    "githubReportedLicense": "Apache-2.0",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "paperbuddy",
@@ -77,7 +98,10 @@
     "domain": "runtime",
     "status": "optional-evaluation",
     "use": "2D paper doll editor architecture",
-    "license": "verify pinned revision"
+    "license": "verify pinned revision",
+    "githubReportedLicense": "MIT",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "nikki-info",
@@ -93,7 +117,10 @@
     "domain": "decomposition",
     "status": "optional-evaluation",
     "use": "batch workflow only if GPU available",
-    "license": "verify code/model terms"
+    "license": "verify code/model terms",
+    "githubReportedLicense": "UNCONFIRMED",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   },
   {
     "id": "qwen-layered",
@@ -101,6 +128,9 @@
     "domain": "decomposition",
     "status": "optional-evaluation",
     "use": "compare separated layers with exact geometry",
-    "license": "verify code/model terms"
+    "license": "verify code/model terms",
+    "githubReportedLicense": "Apache-2.0",
+    "licenseCheckedOn": "2026-12-17",
+    "installStatus": "not installed"
   }
 ]
