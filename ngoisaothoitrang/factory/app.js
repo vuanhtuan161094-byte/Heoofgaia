@@ -32,13 +32,13 @@ function pinMenu(){
   if(ref().anchors.includes(before))$('anchor').value=before;
   $('pins').hidden=!['mesh','registered_crop'].includes(val('mode'))
 }
-const fields=['role','mode','floor','opacity','tolerance','hide','key','tint'];
+const fields=['role','mode','refine','floor','opacity','tolerance','hide','key','tint'];
 function selectLayer(i){
   index=i;options('layers',rows.map((r,j)=>(j+1)+' · '+r.role));$('layers').selectedIndex=i;
   options('role',roles());
   for(const id of fields)$(id).value=row()[id]??'';
   for(const id of ['confirmed','green'])$(id).checked=!!row()[id];
-  for(const id of ['raw','matte','clip']){
+  for(const id of ['raw','matte','clip','trimap']){
     $(id).value='';$(id).previousElementSibling?.remove();
     const tag=document.createElement('small');tag.textContent=row()[id]?' ✓ '+(row()[id].name||'PNG'):'';
     $(id).before(tag)
@@ -82,9 +82,9 @@ function recipe(){
     if(!r.raw)throw Error('Thiếu PNG lớp '+(i+1));
     let placement={mode:r.mode};
     if(['mesh','registered_crop'].includes(r.mode))Object.assign(placement,{sourceAnchors:r.pins,anchorsConfirmed:!!r.confirmed});
-    const l={id:'part'+(i+1),role:r.role,placement,floor:+r.floor,tolerance:+r.tolerance,opacity:+r.opacity/100,
+    const l={id:'part'+(i+1),role:r.role,refine:r.refine||'',placement,floor:+r.floor,tolerance:+r.tolerance,opacity:+r.opacity/100,
       tint:r.tint||null,key:r.key||null,greenMaterialReviewed:!!r.green,hide:(r.hide||'').split(',').map(v=>v.trim()).filter(Boolean)};
-    for(const k of ['raw','matte','clip'])if(r[k]){
+    for(const k of ['raw','matte','clip','trimap'])if(r[k]){
       const filename=k+i+'.png';files[filename]=r[k];l[k==='raw'?'file':k]=filename
     }
     return l
@@ -96,7 +96,7 @@ function recipe(){
 }
 async function compile(d,files){
   const data={};
-  for(const l of d.layers)for(const key of ['file','matte','clip'])if(l[key]){
+  for(const l of d.layers)for(const key of ['file','matte','clip','trimap'])if(l[key]){
     if(!files[l[key]])throw Error('Thiếu '+l[key]);
     data[l[key]]=await bytes(files[l[key]])
   }
@@ -149,7 +149,7 @@ async function init(){
     if(id==='mode')pinMenu()
   };
   for(const id of ['confirmed','green'])$(id).onchange=()=>row()[id]=$(id).checked;
-  for(const id of ['raw','matte','clip'])$(id).onchange=()=>{
+  for(const id of ['raw','matte','clip','trimap'])$(id).onchange=()=>{
     row()[id]=$(id).files[0];
     if(id==='raw'){row().pins={};row().confirmed=false;zoom='fit'}
     selectLayer(index);draw('source').catch(fail)
@@ -168,6 +168,13 @@ async function init(){
   action('focus',focusRef);action('full',()=>{zoom='fit';setZoom()});
   $('zoom').onchange=()=>{zoom=parseInt(val('zoom'))/100;setZoom()};
   $('bg').onchange=()=>stage.className=val('bg');
+  for(const look of ['sapphire','amber','cross'])action(look,async()=>{
+    status('Đang xử lý các lớp R2… Lần đầu có thể mất 10–30 giây.');
+    const presets=await api('r2',{});
+    selected=new Set(presets[look]);zoom='fit';
+    $('report').textContent='';
+    await refresh();await draw('wear')
+  });
   action('sample',sample);action('compile',make);
   action('clear',async()=>{selected.clear();await refresh();await draw('wear')});
   action('qa',async()=>{

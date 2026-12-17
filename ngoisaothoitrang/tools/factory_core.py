@@ -102,7 +102,7 @@ def mesh(im, placement, ref):
 
 def recipe_files(d):
     for layer in d['layers']:
-        for key in ('file','matte','clip'):
+        for key in ('file','matte','clip','trimap'):
             if layer.get(key):
                 yield layer[key]
 
@@ -136,7 +136,16 @@ def produce(d, base, library):
         work=Path(tmp)
         for n,l in enumerate(d['layers']):
             require(l.get('expected',source[l['file']])==source[l['file']],'source changed')
-            im=prepare(read_png(safe(base,l['file'])),l,d['material'],
+            im=read_png(safe(base,l['file']))
+            if l.get('refine'):
+                from factory_matte import refine
+                require(not l.get('key'),'choose either AI segmentation or key')
+                if l.get('trimap'):
+                    with Image.open(safe(base,l['trimap'])) as guide:
+                        im=refine(im,guide,l['refine'])
+                else:
+                    im=refine(im,mode=l['refine'])
+            im=prepare(im,l,d['material'],
                        safe(base,l['matte']) if l.get('matte') else None)
             pl=l['placement']
             if pl['mode']=='mesh':

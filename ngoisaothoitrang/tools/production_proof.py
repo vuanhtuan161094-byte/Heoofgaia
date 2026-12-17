@@ -24,6 +24,12 @@ def run(out):
     for _,p in all_layers:im.alpha_composite(Image.open(p))
     im.save(out/'fixture_composite.png')
     report={'references':len(refs),'compiledSyntheticItems':len(items),'atlasSprites':len(atlas['sprites']),'atlasPages':len(atlas['pages']),'artGate':'OPEN','fixtures':'geometric shapes only; not commercial assets','browser':'not run'}
+    from factory_r2 import build_r2
+    from factory_core import export
+    with tempfile.TemporaryDirectory() as tmp:
+        real=build_r2(Path(tmp)/'library',out/'R2')
+        report['realCandidateQA']=export(list(real['paths'].values()),out/'R2/pack')
+        report['browser']='see separate studio screenshots if ChromeDriver is available'
     report['factoryPackageSha256']=package(out/'Fashion-Asset-Factory.zip')
     (out/'report.json').write_text(json.dumps(report,indent=2));return report
 if __name__=='__main__':

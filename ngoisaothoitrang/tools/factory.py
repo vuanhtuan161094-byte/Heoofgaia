@@ -1,5 +1,5 @@
 """Loopback studio and repeatable batch runner for Fashion Harness V2."""
-import argparse, base64, io, re, zipfile
+import threading, argparse, base64, io, re, zipfile
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 from reference_builder import build
@@ -9,6 +9,16 @@ from factory_core import (ROOT,C,ANCHORS,ROLES,REF,BODY,SAMPLE,Path,sha,json,req
 WEB=ROOT/'factory'
 WORK=ROOT/'build/factory'
 LIB=WORK/'library'
+PRESET_LOCK=threading.Lock()
+
+
+def presets():
+    from factory_r2 import build_r2
+    with PRESET_LOCK:
+        if not hasattr(presets,'data') or not all(p.is_dir() for p in presets.data['paths'].values()):
+            presets.data=build_r2(LIB)
+        data=presets.data
+        return {name:[data['paths'][key].name for key in ids] for name,ids in data['looks'].items()}
 
 
 def reference_job(slot,brief,refs):
@@ -89,6 +99,7 @@ class Studio(BaseHTTPRequestHandler):
             n=int(self.headers['Content-Length'])
             require(0<n<=64*1024*1024,'request up to 64 MiB')
             d=json.loads(self.rfile.read(n))
+            if self.path=='/r2':return self.send_data(presets())
             if self.path=='/compile':
                 return self.send_data(dict(key=upload(d).name))
             if self.path=='/reference':

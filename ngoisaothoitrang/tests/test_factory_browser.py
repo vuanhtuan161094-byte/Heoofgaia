@@ -46,7 +46,7 @@ class FactoryBrowser(unittest.TestCase):
             def js(script):
                 return call(prefix+'/execute/sync',{'script':script,'args':[]})
             def wait(condition):
-                for i in range(100):
+                for i in range(900):
                     if js('return '+condition): return
                     time.sleep(.1)
                 self.fail(js('return document.body.innerText'))
@@ -64,3 +64,9 @@ class FactoryBrowser(unittest.TestCase):
                 (proof/'factory-studio.png').write_bytes(base64.b64decode(call(prefix+'/screenshot')))
             js("document.getElementById('clear').click()")
             wait("document.querySelector('output').textContent.includes('0 món')")
+            for look,n in [('sapphire',12),('amber',9),('cross',11)]:
+                js(f"document.getElementById('{look}').click()")
+                wait(f"document.querySelector('output').textContent.includes('· {n} món')")
+                self.assertEqual(js("return document.querySelectorAll('#library input:checked').length"),n)
+                if os.getenv('GITHUB_ACTIONS')=='true':
+                    (proof/('studio-'+look+'.png')).write_bytes(base64.b64decode(call(prefix+'/screenshot')))

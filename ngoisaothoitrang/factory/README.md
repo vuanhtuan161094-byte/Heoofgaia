@@ -1,3 +1,23 @@
+# Fashion Asset Factory R2
+
+Mở Start-Factory.cmd với Python 3.11/3.12 hoặc chạy python tools/factory.py --open. Các nút bên phải tạo lại 19 món thử từ ảnh gốc ở lần mở đầu. Sau đó có thể bật tắt trong kho. Bỏ chọn món cũ trước khi chọn món cùng loại. Nên thay cả bộ eyes, iris, lashes cùng họ.
+
+- Dạ hội ghép mắt sapphire, tóc Espresso, đầm Nocturne, áo voan Aurelia, giày và khuyên tai.
+- Hoa hồng thay toàn bộ nét mặt, đầm Rosalie và bỏ áo khoác, khuyên tai.
+- Phối lại ghép môi và mày của Hoa hồng với mắt sapphire và đầm xanh, bỏ voan.
+
+Xuất trên dòng lệnh bằng python tools/factory_r2.py --out build/review-01 --export, chọn thư mục mới. Trong CI, R2/pack chứa cả các lựa chọn xung đột, R2/looks.json chỉ rõ tổ hợp. Mã tạo lại cần ảnh nguồn factory/r2 có SHA-256 trong sources.json. Các ảnh gốc ImageGen tham chiếu Master Body, không dùng AP03. R1 cung cấp đôi khuyên tai. Mốc, vùng tách và đường cong được xác định cho bộ nguồn này. Lòng trắng và phần mống mắt bị mí che được tái dựng, má hồng là lớp chuyển sắc. Hình thể chỉ đọc, chân đế bằng. Chưa duyệt mỹ thuật.
+
+## Dùng phân vùng tại máy
+
+Trong Tách nền, màu & che lớp, chọn từng PNG tối đa 4 triệu pixel. Không dùng khóa màu cùng lúc.
+
+- Tinh chỉnh biên xử lý RGBA sẵn có bằng bộ lọc có hướng dẫn.
+- Tách chủ thể học mẫu trên ảnh RGB có nền đồng nhất. Với nền phức tạp, nhập trimap PNG xám L cùng cỡ, 0 là nền chắc chắn, 255 là vật thể, 128 là chưa rõ. Cần ít nhất 8 pixel chắc chắn mỗi lớp. Mạng RBF học từ màu sắc, độ sáng và kết cấu, sau đó ước tính độ phủ tại mép từ màu hai phía. Nếu đã có RGBA, phải cung cấp trimap khi chọn cách này.
+- Voan và thêu cần ảnh RGBA đã tách. Mạng học phân biệt chất vải với thêu. Nếu nhập trimap, 0 là voan mỏng, 255 là thêu đục, 128 là vùng cần suy ra. Hệ số độ phủ từ 24% đến 100% nhân với alpha nguồn. Kiểm tra trên nhiều nền trước khi dùng.
+
+Đây là phân vùng có hướng dẫn trên từng ảnh. Không tự nhận dạng tất cả loại trang phục. Không dùng kết quả thử nền xanh đơn sắc để suy ra chất lượng tách tóc, ren hay voan.
+
 # Fashion Asset Factory · bản thử nghiệm
 
 Chạy từ thư mục ngoisaothoitrang, Python 3.11 hoặc 3.12. Trên Windows có thể mở Start-Factory.cmd sau khi cài Python. Công cụ chỉ lắng nghe ở máy cục bộ.

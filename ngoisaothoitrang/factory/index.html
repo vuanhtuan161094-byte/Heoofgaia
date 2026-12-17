@@ -25,6 +25,8 @@
 <select id="anchor" aria-label="Điểm neo"></select>
 <div class="row"><button id="reset">Xoá mốc</button><label><input type="checkbox" id="confirmed">Xác nhận</label></div></section>
 <details><summary>Tách nền, màu &amp; che lớp</summary>
+<label>Phân vùng &amp; alpha<select id="refine"><option value="">Giữ nguồn</option><option value="edge">Tinh chỉnh biên RGBA</option><option value="segment">AI · Tách chủ thể</option><option value="voile">AI · Voan và thêu</option></select></label>
+<label>Trimap PNG xám (tuỳ chọn)<input type="file" id="trimap" accept="image/png"></label>
 <label>Matte xám cùng cỡ nguồn<input id="matte" type="file" accept="image/png"></label>
 <label>Mask xám 1024 × 1536<input id="clip" type="file" accept="image/png"></label>
 <div class="row"><label>Nền #RRGGBB<input id="key" placeholder="#00ff00"></label><label>Nhuộm màu<input id="tint" placeholder="#9b466d"></label></div>
@@ -41,6 +43,8 @@
 <output id="message" role="status">Đang kết nối Harness V2…</output>
 </article>
 <aside>
+<h2>Thử bộ R2</h2>
+<div class="row"><button id="sapphire">Dạ hội</button><button id="amber">Hoa hồng</button><button id="cross">Phối lại</button></div>
 <h2>03 &nbsp; Kho thử đồ</h2>
 <p id="count"></p><div id="library"></div>
 <button id="clear">Bỏ chọn</button>

@@ -9,8 +9,10 @@ def package(out):
     paths=['Start-Factory.cmd','production/contract_v2.json','production/requirements.txt',
            'factory/index.html','factory/style.css','factory/app.js','factory/README.md',
            'factory/sample/sapphire.json','factory/sample/sapphire.png']
+    paths+=['factory/r2/'+n for n in ['sources.json','hair.png','face.png','amber.png','coat.png',
+                                     'dress.png','rose.png','shoes.png']]
     paths+=['assets/master_golden_v1/'+n for n in ['manifest.json','master_body.png','source.webp']]
-    paths+=['tools/'+n+'.py' for n in ['factory','factory_ai','factory_core','asset_extractor',
+    paths+=['tools/'+n+'.py' for n in ['factory','factory_r2','factory_matte','factory_ai','factory_core','asset_extractor',
                                       'asset_compiler','asset_validator','reference_builder','atlas_builder']]
     with ZipFile(out,'w',ZIP_DEFLATED) as z:
         for path in sorted(paths):
