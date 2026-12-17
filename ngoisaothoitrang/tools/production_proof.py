@@ -26,9 +26,11 @@ def run(out):
     report={'references':len(refs),'compiledSyntheticItems':len(items),'atlasSprites':len(atlas['sprites']),'atlasPages':len(atlas['pages']),'artGate':'OPEN','fixtures':'geometric shapes only; not commercial assets','browser':'not run'}
     from factory_r2 import build_r2
     from factory_core import export
+    from factory_matrix import render_matrix
     with tempfile.TemporaryDirectory() as tmp:
         real=build_r2(Path(tmp)/'library',out/'R2')
         report['realCandidateQA']=export(list(real['paths'].values()),out/'R2/pack')
+        report['atlasOutfits']=render_matrix(out/'R2')
         report['browser']='see separate studio screenshots if ChromeDriver is available'
     report['factoryPackageSha256']=package(out/'Fashion-Asset-Factory.zip')
     (out/'report.json').write_text(json.dumps(report,indent=2));return report

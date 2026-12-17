@@ -69,6 +69,7 @@ class R2(unittest.TestCase):
         coat=alpha('aurelia')
         self.assertGreater(((coat>30)&(coat<220)).sum(),100000)
         self.assertGreater((coat>230).sum(),5000)
+        self.assertFalse(alpha('ballet')[:,470:481].any())
         toes=np.array(Image.open(BODY))[1465:,:,3]>160
         self.assertFalse(((alpha('ballet')[1465:]<100)&toes).any())
         for name in ('nocturne','rosalie'):

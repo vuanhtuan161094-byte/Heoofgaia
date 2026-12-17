@@ -108,7 +108,9 @@ def shoe_pair(im):
         for y in range(1332,1519):
             a,b=ends(y),ends(y+1)
             mesh.append(((x0,y,x1,y+1),a[:2]+b[:2]+b[2:]+a[2:]))
-        fitted.alpha_composite(shoes.transform(SIZE,Image.Transform.MESH,mesh,Image.Resampling.BICUBIC))
+        isolated=canvas()
+        isolated.paste(shoes.crop((x0,1332,x1,1519)),(x0,1332))
+        fitted.alpha_composite(isolated.transform(SIZE,Image.Transform.MESH,mesh,Image.Resampling.BICUBIC))
     return fitted
 
 

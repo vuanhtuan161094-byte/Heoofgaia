@@ -55,3 +55,5 @@ python tools/factory_ai.py earrings "Sapphire and pearl" local-api.json 42 build
 ```
 
 Đầu ra gồm job.json, run.json và PNG thô. Duyệt hình và tách lớp trước khi nhập vào studio. Bộ test dùng máy chủ giả lập để kiểm tra giao thức. Chưa kiểm chứng suy luận bằng GPU. Chưa có SAM, matting thần kinh, tái tạo vải tự động, chân cao gót hoặc phân lớp tự động theo ngữ nghĩa.
+
+Trong gói CI, R2/matrix.png hiển thị 32 tổ hợp từ chính atlas đã lưu. Xem R2/matrix.json theo thứ tự trái sang phải rồi xuống dòng. Ba bộ mẫu được so từng pixel với kết quả ghép PNG toàn khung. Phép so này chỉ kiểm tra cách đóng gói và ghép lớp.
