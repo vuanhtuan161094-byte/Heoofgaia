@@ -1,0 +1,11 @@
+{
+  "id": "sapphire_01", "slot": "earrings", "material": "opaque",
+  "origin": "ImageGen, REF10, sapphire and pearl earrings, visual review pending",
+  "layers": [{
+    "id": "pair", "role": "main", "file": "sapphire.png",
+    "expected": "d46fd7f01f08cb2012f8f2e9c45760445c5c33d36dc194fa94f1143421d6939f",
+    "floor": 4,
+    "placement": {"mode":"registered_crop","anchorsConfirmed":true,
+      "sourceAnchors":{"ear_image_left":[302,430],"ear_image_right":[1124,430]}}
+  }]
+}

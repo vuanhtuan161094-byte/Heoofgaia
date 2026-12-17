@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier · Ngôi Sao Thời Trang</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header><strong>✧ &nbsp;Atelier</strong><span>NGÔI SAO THỜI TRANG</span><small>MASTER V1 &nbsp; · &nbsp; 1024 × 1536 &nbsp; · &nbsp; CHỈ ĐỌC</small>
+<button id="sample">Thử khuyên sapphire</button></header>
+<main>
+<aside>
+<h2>01 &nbsp; Tạo món đồ</h2>
+<label>Mã phiên bản gốc<input id="name" value="sapphire_01" maxlength="64"></label>
+<div class="row"><label>Danh mục<select id="slot"></select></label>
+<label>Chất liệu<select id="material"><option value="opaque">Đục</option><option value="sheer">Xuyên thấu</option><option value="effect">Hiệu ứng</option></select></label></div>
+<details><summary>Nguồn &amp; tương thích</summary>
+<label>Nguồn mỹ thuật<input id="origin" value="Local PNG"></label>
+<label>Họ mắt<input id="family"></label>
+<label>Cần ID (dấu phẩy)<input id="requires"></label>
+<label>Loại trừ ID<input id="conflicts"></label>
+<label id="shoe"><input type="checkbox" id="flat">Đã xác nhận đế bằng</label></details>
+<h2>02 &nbsp; Lớp ảnh</h2>
+<div class="row"><select id="layers" aria-label="Chọn lớp"></select><button id="add">＋</button><button id="remove">−</button></div>
+<label>Vai trò<select id="role"></select></label>
+<label>Nguồn PNG<input type="file" id="raw" accept="image/png"></label>
+<label>Căn chỉnh<select id="mode"><option value="registered_crop">Điểm neo · đồng dạng</option><option value="mesh">Lưới TPS · từ 3 điểm</option><option value="exact_reference">Đúng khung REF</option><option value="master">Khung 1024 × 1536</option></select></label>
+<section id="pins"><p>Chọn mốc rồi chạm lên ảnh nguồn ở giữa.</p>
+<select id="anchor" aria-label="Điểm neo"></select>
+<div class="row"><button id="reset">Xoá mốc</button><label><input type="checkbox" id="confirmed">Xác nhận</label></div></section>
+<details><summary>Tách nền, màu &amp; che lớp</summary>
+<label>Matte xám cùng cỡ nguồn<input id="matte" type="file" accept="image/png"></label>
+<label>Mask xám 1024 × 1536<input id="clip" type="file" accept="image/png"></label>
+<div class="row"><label>Nền #RRGGBB<input id="key" placeholder="#00ff00"></label><label>Nhuộm màu<input id="tint" placeholder="#9b466d"></label></div>
+<div class="row"><label>Ngưỡng nền<input type="number" min="0" max="220" id="tolerance"></label><label>Lọc alpha ≤<input type="number" min="0" max="254" id="floor"></label></div>
+<label>Độ đục (%)<input id="opacity" type="number" min="1" max="100"></label>
+<label>Che danh mục thấp hơn<input id="hide" placeholder="top, skirt"></label>
+<label><input type="checkbox" id="green">Đã duyệt vải xanh</label></details>
+<button class="primary" id="compile">Biên dịch &amp; thử đồ</button>
+</aside>
+<article>
+<nav><button id="source">Ảnh nguồn</button><button id="wear">Thử đồ</button><button id="base">Cơ thể</button><select id="bg" aria-label="Nền"><option value="linen">Kem</option><option value="dark">Đêm</option><option value="mint">Ngọc</option><option value="grid">Lưới</option></select></nav>
+<div id="stage" class="linen"><canvas width="1024" height="1536"></canvas></div>
+<nav><span id="info"></span><button id="focus">Vùng REF</button><button id="full">Vừa khung</button><select id="zoom" aria-label="Zoom"><option>100%</option><option>200%</option><option>400%</option><option>800%</option></select></nav>
+<output id="message" role="status">Đang kết nối Harness V2…</output>
+</article>
+<aside>
+<h2>03 &nbsp; Kho thử đồ</h2>
+<p id="count"></p><div id="library"></div>
+<button id="clear">Bỏ chọn</button>
+<h2>04 &nbsp; Kiểm tra &amp; xuất</h2>
+<div class="row"><button id="qa">Kiểm tra lô</button><button id="export">Tải ZIP</button></div>
+<pre id="report"></pre>
+<p>Kho thử nghiệm. ZIP có thể chứa món xung đột, chỉ dùng tổ hợp đã kiểm tra. Chưa duyệt mỹ thuật.</p>
+<h2>05 &nbsp; Tạo nguồn AI</h2>
+<label>Mô tả thiết kế<textarea rows="3" id="brief" placeholder="Khuyên tai sapphire viền ngọc trai…"></textarea></label>
+<button id="reference">Tải gói tham chiếu AI</button>
+<p>Gồm ảnh, mask, mốc và prompt. Tạo ảnh bên ngoài hoặc chạy ComfyUI cục bộ bằng CLI, sau đó nhập PNG.</p>
+<details><summary>Xử lý nhiều công thức</summary><p>Chạy lần lượt các JSON đã xuất trong ZIP, kèm ảnh nguồn tương ứng.</p>
+<input type="file" id="batch" multiple accept=".json,.png"><button id="run">Chạy lô</button></details>
+</aside></main></body></html>
