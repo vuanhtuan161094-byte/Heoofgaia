@@ -1,0 +1,28 @@
+{
+  "id": "ap03_eyes",
+  "slot": "eyes",
+  "bodyVersion": "master_golden_v1",
+  "bodySha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "pose": "front_v1",
+  "reference": "REF02",
+  "material": "opaque",
+  "layers": [
+    {
+      "id": "sclera",
+      "role": "sclera",
+      "file": "layers/eyes_sclera.png",
+      "placement": {
+        "mode": "master"
+      }
+    },
+    {
+      "id": "lid",
+      "role": "lid",
+      "file": "layers/eyes_lid.png",
+      "placement": {
+        "mode": "master"
+      }
+    }
+  ],
+  "fitFamily": "fc01_almond_v1"
+}

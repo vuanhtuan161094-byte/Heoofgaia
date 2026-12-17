@@ -1,0 +1,156 @@
+{
+  "bodySha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "sourceSha256": "c9f803debcf7701db44f9a9f0264a0990a994fb4be94a8c03a82bb19fcfd77ea",
+  "sourceCanvas": [
+    1254,
+    1254
+  ],
+  "canonicalCanvas": [
+    1024,
+    1536
+  ],
+  "sourceLandmarks": [
+    [
+      459.19711538461536,
+      592.8365384615385
+    ],
+    [
+      792.7932692307693,
+      592.8365384615385
+    ],
+    [
+      630.0144230769231,
+      903.3221153846154
+    ]
+  ],
+  "targetLandmarks": [
+    [
+      478.0,
+      116.0
+    ],
+    [
+      538.0,
+      116.0
+    ],
+    [
+      509.0,
+      172.0
+    ]
+  ],
+  "registration": {
+    "scale": 0.1801347253909707,
+    "translation": [
+      395.3285269272865,
+      9.233141563531916
+    ],
+    "residualPx": [
+      0.051582692846799505,
+      0.14012450063112072,
+      0.1899498581021135
+    ],
+    "maxResidualPx": 0.1899498581021135
+  },
+  "layers": [
+    {
+      "slot": "blush",
+      "role": "main",
+      "z": 39,
+      "file": "blush_main.png",
+      "sha256": "94fe1030d06e86bc238b9469e237970f4711ee3bd49c8df8251691a066d0daae",
+      "bbox": [
+        447,
+        113,
+        570,
+        159
+      ]
+    },
+    {
+      "slot": "nose",
+      "role": "main",
+      "z": 40,
+      "file": "nose_main.png",
+      "sha256": "f30073cadb8f116df4e8474c87c2496b588dcaacce054ca423a126184ca6d69a",
+      "bbox": [
+        489,
+        125,
+        529,
+        170
+      ]
+    },
+    {
+      "slot": "lips",
+      "role": "main",
+      "z": 42,
+      "file": "lips_main.png",
+      "sha256": "00ad1cef550f0c83aec3937db608c38728957a78972b81abc01b4a2208d409a4",
+      "bbox": [
+        484,
+        160,
+        534,
+        185
+      ]
+    },
+    {
+      "slot": "eyes",
+      "role": "sclera",
+      "z": 42,
+      "file": "eyes_sclera.png",
+      "sha256": "4fe38a73b07d02709f457db28d264af89758c00ce281b70668714d91c73d3f69",
+      "bbox": [
+        462,
+        112,
+        554,
+        122
+      ]
+    },
+    {
+      "slot": "iris",
+      "role": "main",
+      "z": 43,
+      "file": "iris_main.png",
+      "sha256": "2792b4cca62be2971b16bcde4462cd3571375641bf4b7b0852c3f9c3b40e2fca",
+      "bbox": [
+        470,
+        112,
+        547,
+        122
+      ]
+    },
+    {
+      "slot": "eyes",
+      "role": "lid",
+      "z": 44,
+      "file": "eyes_lid.png",
+      "sha256": "9f07740b6f0d77d0bc11927e07241585590473b82c0339bb6b77474cf1e3a182",
+      "bbox": [
+        447,
+        102,
+        570,
+        131
+      ]
+    },
+    {
+      "slot": "brows",
+      "role": "main",
+      "z": 45,
+      "file": "brows_main.png",
+      "sha256": "0bd0523d03cc26c7c3d27c75fdb5b4fbdcce986e2b20447df74d94f0b6d61887",
+      "bbox": [
+        445,
+        91,
+        572,
+        110
+      ]
+    }
+  ],
+  "eyeMaskSha256": "0706dbe09879c5c0dc2f14b08bbd1f6bfa853b39716a2cb3eae71ddacc587eb4",
+  "eyeClipMaskSha256": "2f3f05feb12edfddb8e1d81529a245638570bb4afeff2dccc8298b6e0e6dd9d6",
+  "changedPixels": 6909,
+  "changedOutsideFace": 0,
+  "limitations": [
+    "Manual masks and feathered source skin patches; not semantic decomposition of all features.",
+    "Visible iris fragment only; occluded iris not reconstructed. Sclera behind iris is neutral reconstruction.",
+    "Lashes and eyeliner remain in lid layer.",
+    "Provisional landmarks, visual and cross-fit approval pending."
+  ]
+}

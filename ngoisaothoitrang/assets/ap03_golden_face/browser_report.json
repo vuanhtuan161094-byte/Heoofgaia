@@ -1,0 +1,7 @@
+{
+  "validToggleCombinations": 48,
+  "uniqueCanvasHashes": 48,
+  "pageErrors": [],
+  "changedOutsideFace": 0,
+  "method": "Chromium canvas, real PNG inputs; 1 eye family only; toggle tests not cross-fit acceptance"
+}

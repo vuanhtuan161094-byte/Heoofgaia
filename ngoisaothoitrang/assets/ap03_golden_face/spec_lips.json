@@ -1,0 +1,19 @@
+{
+  "id": "ap03_lips",
+  "slot": "lips",
+  "bodyVersion": "master_golden_v1",
+  "bodySha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "pose": "front_v1",
+  "reference": "REF01",
+  "material": "opaque",
+  "layers": [
+    {
+      "id": "main",
+      "role": "main",
+      "file": "layers/lips_main.png",
+      "placement": {
+        "mode": "master"
+      }
+    }
+  ]
+}

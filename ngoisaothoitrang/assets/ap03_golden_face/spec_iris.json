@@ -1,0 +1,27 @@
+{
+  "id": "ap03_iris",
+  "slot": "iris",
+  "bodyVersion": "master_golden_v1",
+  "bodySha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "pose": "front_v1",
+  "reference": "REF02",
+  "material": "opaque",
+  "layers": [
+    {
+      "id": "main",
+      "role": "main",
+      "file": "layers/iris_main.png",
+      "placement": {
+        "mode": "master"
+      },
+      "clipMask": {
+        "file": "eye_clip_mask.png",
+        "sha256": "2f3f05feb12edfddb8e1d81529a245638570bb4afeff2dccc8298b6e0e6dd9d6"
+      }
+    }
+  ],
+  "fitFamily": "fc01_almond_v1",
+  "requires": [
+    "ap03_eyes"
+  ]
+}
