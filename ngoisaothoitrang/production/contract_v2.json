@@ -1,0 +1,440 @@
+{
+  "version": 2,
+  "bodyVersion": "master_golden_v1",
+  "pose": "front_v1",
+  "canvas": [
+    1024,
+    1536
+  ],
+  "bodySha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6",
+  "sourceSha256": "a817163c4319c488e9ec5c908617cd2608e398f4427cf04a7cd24694a8d46c2a",
+  "references": [
+    {
+      "id": "REF00",
+      "name": "full_body",
+      "box": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "scale": 1,
+      "anchors": [
+        "head_top",
+        "chin",
+        "shoulder_image_left",
+        "shoulder_image_right",
+        "hip_image_left",
+        "hip_image_right",
+        "foot_image_left",
+        "foot_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF01",
+      "name": "face",
+      "box": [
+        420,
+        20,
+        596,
+        224
+      ],
+      "scale": 5,
+      "anchors": [
+        "head_top",
+        "chin",
+        "ear_image_left",
+        "ear_image_right",
+        "eye_image_left_est",
+        "eye_image_right_est",
+        "mouth_est"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF02",
+      "name": "eyes",
+      "box": [
+        443,
+        87,
+        575,
+        145
+      ],
+      "scale": 8,
+      "anchors": [
+        "eye_image_left_est",
+        "eye_image_right_est"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF03",
+      "name": "hair",
+      "box": [
+        180,
+        0,
+        844,
+        1000
+      ],
+      "scale": 1,
+      "anchors": [
+        "head_top",
+        "chin",
+        "ear_image_left",
+        "ear_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF04",
+      "name": "upper_body",
+      "box": [
+        260,
+        215,
+        765,
+        850
+      ],
+      "scale": 2,
+      "anchors": [
+        "neck_base",
+        "shoulder_image_left",
+        "shoulder_image_right",
+        "waist_image_left",
+        "waist_image_right",
+        "wrist_image_left",
+        "wrist_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF05",
+      "name": "lower_body",
+      "box": [
+        245,
+        435,
+        780,
+        1508
+      ],
+      "scale": 1,
+      "anchors": [
+        "waist_image_left",
+        "waist_image_right",
+        "hip_image_left",
+        "hip_image_right",
+        "knee_image_left",
+        "knee_image_right",
+        "ankle_image_left",
+        "ankle_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF06",
+      "name": "dress",
+      "box": [
+        80,
+        190,
+        944,
+        1536
+      ],
+      "scale": 1,
+      "anchors": [
+        "neck_base",
+        "shoulder_image_left",
+        "shoulder_image_right",
+        "waist_image_left",
+        "waist_image_right",
+        "hip_image_left",
+        "hip_image_right",
+        "foot_image_left",
+        "foot_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF07",
+      "name": "coat",
+      "box": [
+        80,
+        190,
+        944,
+        1510
+      ],
+      "scale": 1,
+      "anchors": [
+        "neck_base",
+        "shoulder_image_left",
+        "shoulder_image_right",
+        "elbow_image_left",
+        "elbow_image_right",
+        "wrist_image_left",
+        "wrist_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF08",
+      "name": "footwear",
+      "box": [
+        340,
+        1170,
+        620,
+        1536
+      ],
+      "scale": 3,
+      "anchors": [
+        "ankle_image_left",
+        "ankle_image_right",
+        "foot_image_left",
+        "foot_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF09",
+      "name": "hands",
+      "box": [
+        260,
+        610,
+        755,
+        860
+      ],
+      "scale": 2,
+      "anchors": [
+        "wrist_image_left",
+        "wrist_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF10",
+      "name": "earrings",
+      "box": [
+        408,
+        95,
+        608,
+        250
+      ],
+      "scale": 5,
+      "anchors": [
+        "ear_image_left",
+        "ear_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF11",
+      "name": "necklace",
+      "box": [
+        350,
+        173,
+        665,
+        390
+      ],
+      "scale": 3,
+      "anchors": [
+        "chin",
+        "neck_base",
+        "shoulder_image_left",
+        "shoulder_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF12",
+      "name": "headwear",
+      "box": [
+        200,
+        0,
+        824,
+        300
+      ],
+      "scale": 2,
+      "anchors": [
+        "head_top",
+        "ear_image_left",
+        "ear_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    },
+    {
+      "id": "REF13",
+      "name": "back_accessories",
+      "box": [
+        0,
+        0,
+        1024,
+        1536
+      ],
+      "scale": 1,
+      "anchors": [
+        "shoulder_image_left",
+        "shoulder_image_right",
+        "waist_image_left",
+        "waist_image_right"
+      ],
+      "allowedRegion": "crop bounds only; not semantic occlusion",
+      "anchorStatus": "provisional"
+    }
+  ],
+  "slots": {
+    "eyes": [
+      "REF02",
+      44
+    ],
+    "iris": [
+      "REF02",
+      43
+    ],
+    "brows": [
+      "REF01",
+      45
+    ],
+    "lashes": [
+      "REF02",
+      46
+    ],
+    "nose": [
+      "REF01",
+      40
+    ],
+    "lips": [
+      "REF01",
+      42
+    ],
+    "expression": [
+      "REF01",
+      47
+    ],
+    "eyeshadow": [
+      "REF02",
+      41
+    ],
+    "eyeliner": [
+      "REF02",
+      46
+    ],
+    "blush": [
+      "REF01",
+      39
+    ],
+    "lipstick": [
+      "REF01",
+      43
+    ],
+    "foundation": [
+      "REF01",
+      38
+    ],
+    "face_art": [
+      "REF01",
+      47
+    ],
+    "hair": [
+      "REF03",
+      60
+    ],
+    "top": [
+      "REF04",
+      50
+    ],
+    "pants": [
+      "REF05",
+      49
+    ],
+    "skirt": [
+      "REF05",
+      50
+    ],
+    "dress": [
+      "REF06",
+      50
+    ],
+    "coat": [
+      "REF07",
+      55
+    ],
+    "cape": [
+      "REF13",
+      8
+    ],
+    "hosiery": [
+      "REF05",
+      47
+    ],
+    "shoes": [
+      "REF08",
+      52
+    ],
+    "gloves": [
+      "REF09",
+      56
+    ],
+    "earrings": [
+      "REF10",
+      58
+    ],
+    "necklace": [
+      "REF11",
+      57
+    ],
+    "hat": [
+      "REF12",
+      65
+    ],
+    "crown": [
+      "REF12",
+      65
+    ],
+    "hairpin": [
+      "REF12",
+      66
+    ],
+    "veil": [
+      "REF12",
+      67
+    ],
+    "headband": [
+      "REF12",
+      66
+    ],
+    "wings": [
+      "REF13",
+      5
+    ]
+  },
+  "conflicts": [
+    [
+      "dress",
+      "top"
+    ],
+    [
+      "dress",
+      "pants"
+    ],
+    [
+      "dress",
+      "skirt"
+    ],
+    [
+      "pants",
+      "skirt"
+    ]
+  ],
+  "footProfile": "flat_v1",
+  "approval": "technical-candidate only; user visual acceptance and actual garment proof required"
+}
