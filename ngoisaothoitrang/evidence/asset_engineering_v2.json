@@ -1,0 +1,36 @@
+{
+  "testedCommit": "be11a1d5ba9f140f2492d42cd0334cf825115f10",
+  "ci": {
+    "run": 4,
+    "id": 50027026437,
+    "conclusion": "success",
+    "url": "https://github.com/vuanhtuan161094-byte/Heoofgaia/actions/runs/50027026437"
+  },
+  "artifact": {
+    "id": 17100489965,
+    "sha256": "3167ededfa8d9cc9c1bad3cac24d86721fd419944b86ba732297dba42c114564",
+    "bytes": 2867476,
+    "expires": "2027-01-16T10:03:18Z",
+    "fileCount": 87
+  },
+  "downloadVerification": {
+    "zipIntegrity": "pass",
+    "referenceFileHashes": 56,
+    "exactReferenceCropRoundTrips": 14,
+    "exactAtlasRoundTrips": 3,
+    "masterSha256": "eeaacf8cd520408ce076a64ebc126d4600d93fb2441ad82f523f7ab2c8dc9ea6"
+  },
+  "status": {
+    "AP01": "technical pass; provisional anchors",
+    "AP02": "mechanical fixture pass; real semantic extraction and per-item occlusion open",
+    "art": "OPEN"
+  },
+  "limitations": [
+    "3 synthetic shapes are not game art",
+    "No new ImageGen images; no browser tests for this production proof",
+    "Reference images and fixtures generated in CI, not committed as redundant PNGs; regenerate using production_proof.py",
+    "Mask application is implemented, automatic semantic extraction and material matting are not",
+    "Compatibility validator offline, not integrated into browser runtime",
+    "Master bikini baked in; flat foot profile only; estimated face anchors"
+  ]
+}
