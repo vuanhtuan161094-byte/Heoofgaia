@@ -1,0 +1,214 @@
+{
+  "verified_run": 52885377851,
+  "verified_job": 163724082250,
+  "artifact_id": 18297195923,
+  "artifact_sha256": "7d46a80f426221cb03105e3f16745bd38580b665bb3db21f15b9bfb4707f47a2",
+  "inventory": {
+    "sha256": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
+    "bytes": 629239671,
+    "comparison_v4": {
+      "files": 1951,
+      "asset_files": 1918,
+      "roles_metadata": 161,
+      "heroes": 146,
+      "particles": 223,
+      "note": "Native candidate counts are not equivalent to converted Web asset counts."
+    },
+    "apk": {
+      "bytes": 100375857,
+      "sha256": "05d3b1e38206e73ae8c4537d571c34d8f087c3118816afa55092c65bac6bf570",
+      "is_zip": true,
+      "files": 4863,
+      "uncompressed_bytes": 126825936,
+      "extensions": {
+        ".png": 3791,
+        ".xml": 342,
+        ".lua": 217,
+        ".ogg": 143,
+        ".idx": 120,
+        ".pak": 120,
+        ".version": 43,
+        ".mp3": 34,
+        ".properties": 20,
+        ".fx": 10,
+        ".kotlin_builtins": 7,
+        ".dex": 3,
+        ".bin": 2,
+        ".json": 2,
+        ".": 2,
+        ".so": 2,
+        ".arsc": 1,
+        "(none)": 1,
+        ".sf": 1,
+        ".rsa": 1,
+        ".mf": 1
+      },
+      "top_dirs": {
+        "assets/png": 3473,
+        "assets/ui": 384,
+        "assets/data": 255,
+        "assets/skillvoice": 107,
+        "assets/audio": 70,
+        "res/color": 17,
+        "res/color-v23": 9,
+        "assets/particles": 6,
+        "com/appsflyer": 2,
+        "AndroidManifest.xml": 1,
+        "DebugProbesKt.bin": 1,
+        "META-INF/androidx.annotation_annotation-experimental.version": 1,
+        "META-INF/androidx.appcompat_appcompat.version": 1,
+        "META-INF/androidx.arch.core_core-runtime.version": 1,
+        "META-INF/androidx.asynclayoutinflater_asynclayoutinflater.version": 1,
+        "META-INF/androidx.browser_browser.version": 1,
+        "META-INF/androidx.cardview_cardview.version": 1,
+        "META-INF/androidx.coordinatorlayout_coordinatorlayout.version": 1,
+        "META-INF/androidx.core_core-ktx.version": 1,
+        "META-INF/androidx.core_core.version": 1,
+        "META-INF/androidx.cursoradapter_cursoradapter.version": 1,
+        "META-INF/androidx.customview_customview.version": 1,
+        "META-INF/androidx.documentfile_documentfile.version": 1,
+        "META-INF/androidx.drawerlayout_drawerlayout.version": 1,
+        "META-INF/androidx.fragment_fragment.version": 1,
+        "META-INF/androidx.interpolator_interpolator.version": 1,
+        "META-INF/androidx.legacy_legacy-support-core-ui.version": 1,
+        "META-INF/androidx.legacy_legacy-support-core-utils.version": 1,
+        "META-INF/androidx.legacy_legacy-support-v4.version": 1,
+        "META-INF/androidx.lifecycle_lifecycle-livedata-core.version": 1
+      },
+      "candidate_categories_overlap": {
+        "configuration_candidate": 807,
+        "ui_candidate": 3255,
+        "audio_candidate": 181,
+        "character_candidate": 99,
+        "animation_candidate": 3,
+        "image_candidate": 3791,
+        "vfx_candidate": 16
+      },
+      "native_libraries": [
+        "lib/arm64-v8a/libTTMX.so",
+        "lib/armeabi-v7a/libTTMX.so"
+      ],
+      "engine_format_markers": [
+        "assets/data/config/ear_table.idx",
+        "assets/data/config/ear_table.pak",
+        "assets/data/config/map_zhangjie.idx",
+        "assets/data/config/map_zhangjie.pak",
+        "assets/data/ear_table_mkh3_240619_fixed.json",
+        "assets/data/particle1.fx",
+        "assets/data/particle2.fx",
+        "assets/data/particle3.fx",
+        "assets/data/particle4.fx",
+        "assets/data/particle5.fx",
+        "assets/data/particle6.fx",
+        "lib/arm64-v8a/libTTMX.so",
+        "lib/armeabi-v7a/libTTMX.so"
+      ],
+      "header_samples": [
+        {
+          "extension": ".png",
+          "header_hex": "89504e470d0a1a0a0000000d49484452",
+          "bytes": 98
+        },
+        {
+          "extension": ".pak",
+          "header_hex": "43464643237824240000003d00000019",
+          "bytes": 87
+        },
+        {
+          "extension": ".fx",
+          "header_hex": "000f0000000f6469616e78692d716961",
+          "bytes": 46242
+        },
+        {
+          "extension": ".mp3",
+          "header_hex": "49443303000000000023545353450000",
+          "bytes": 24703
+        },
+        {
+          "extension": ".ogg",
+          "header_hex": "4f6767530002000000000000000057aa",
+          "bytes": 5300
+        },
+        {
+          "extension": ".bin",
+          "header_hex": "cafebabe00000034003f01002c6b6f74",
+          "bytes": 1738
+        }
+      ]
+    },
+    "obb": {
+      "bytes": 528805401,
+      "sha256": "1cd1a05128bb7cd9d0766e915b287c03ffebc524b2e4536947b08c7c81b26d2f",
+      "is_zip": true,
+      "files": 28774,
+      "uncompressed_bytes": 527872198,
+      "extensions": {
+        ".png": 28772,
+        "(none)": 1,
+        ".fx": 1
+      },
+      "top_dirs": {
+        "png/role": 24227,
+        "png/item": 2151,
+        "png/ui": 931,
+        "png/battle": 557,
+        "png/arena": 86,
+        "png/common": 25,
+        "data/.DS_Store": 1,
+        "data/particle5.fx": 1,
+        "particles/flash_teleport_golden_caststripe.png": 1,
+        "particles/feihe.png": 1,
+        "particles/fx_shengjiang.png": 1,
+        "particles/l_xing_004.png": 1,
+        "particles/hongbanbyue02.png": 1,
+        "particles/xinjia1de.png": 1,
+        "particles/machaoma1.png": 1,
+        "particles/banyuezhanhong.png": 1,
+        "particles/daoduan.png": 1,
+        "particles/longchens.png": 1,
+        "particles/yuan.png": 1,
+        "particles/zhuangbei_effect.png": 1,
+        "particles/fxguangjianwcy.png": 1,
+        "particles/sanheyifazhen03.png": 1,
+        "particles/m_huo1_alphy_hongdi.png": 1,
+        "particles/mapvillage_285x167.png": 1,
+        "particles/healing_flash_red.png": 1,
+        "particles/tex_leidianxuelie_l.png": 1,
+        "particles/fx_guangsui1213131.png": 1,
+        "particles/zhuazi01.png": 1,
+        "particles/yumaoslh.png": 1,
+        "particles/moshengderen.png": 1
+      },
+      "candidate_categories_overlap": {
+        "vfx_candidate": 795,
+        "image_candidate": 28772,
+        "audio_candidate": 5,
+        "character_candidate": 24255,
+        "ui_candidate": 994,
+        "configuration_candidate": 4
+      },
+      "native_libraries": [],
+      "engine_format_markers": [
+        "data/particle5.fx"
+      ],
+      "header_samples": [
+        {
+          "extension": ".png",
+          "header_hex": "89504e470d0a1a0a0000000d49484452",
+          "bytes": 96
+        },
+        {
+          "extension": ".fx",
+          "header_hex": "00ef000000115368695a696f6e674461",
+          "bytes": 830037
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The APK and OBB are ZIP archives; per-entry format headers sampled only.",
+    "No cross-archive deduplication or validated animation sequence mapping.",
+    "No decoded PAK or FX database, no extracted art set retained.",
+    "Native binary was deleted by CI cleanup; no persistent private archive or independent editable checkout exists."
+  ]
+}
