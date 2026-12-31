@@ -1,0 +1,41 @@
+{
+  "package": "mobi.mgh.mong.daihiep",
+  "status": "publisher metadata only; no downloaded bytes",
+  "versions": [
+    {
+      "version": "2.5.5",
+      "size_mb": 600.1,
+      "sha256_reported": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download"
+    },
+    {
+      "version": "2.5.2",
+      "size_mb": 569.1,
+      "sha256_reported": "88af16ebfe2bf11a13827eef79fc3a321a8ddaf3434c368184ad52d350e99156",
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download/2.5.2"
+    },
+    {
+      "version": "2.5.1",
+      "size_mb": 505.2,
+      "sha256_reported": "56169c3423df8bd2f58fe132f5252274e08dac51698af89c2de5495717438a7b",
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download/2.5.1"
+    },
+    {
+      "version": "2.4.0",
+      "size_mb": 490.5,
+      "sha256_reported": null,
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download/2.4.0"
+    }
+  ],
+  "upstream_commit": "572f5938ee99b45c1d239b077daf757cf1fbe3b4",
+  "original_inputs": [
+    {
+      "name": "mhgh-vc9.apk",
+      "status": "no accessible link"
+    },
+    {
+      "name": "MHGH.zip",
+      "status": "no accessible link"
+    }
+  ]
+}
