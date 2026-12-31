@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "upstream_commit": "572f5938ee99b45c1d239b077daf757cf1fbe3b4",
+  "verified_git_tree": "973acf19ab796a0c191fb3de139d698c86452d35",
+  "source_files": 1951,
+  "web_zip_sha256": "41e8ce88cda7639f271d3781eb0963341116d9d8837c3a0970d0e1e56f1831b5",
+  "xapk_bytes": 629239671,
+  "xapk_sha256": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
+  "drive_bytes_fetched": true,
+  "parts_hash_verified": true,
+  "reassembly_hash_verified": true,
+  "source_zip_crc_pass": true,
+  "source_git_tree_matches_upstream": true,
+  "private_package": {
+    "filename": "MHGH_Private_Editable_Playable.zip",
+    "bytes": 109761738,
+    "sha256": "8c02e368a22eeb66142a51a253dbaca6fc6832963c194a4468ade325ced46c72",
+    "original_game_files_unchanged": 1951,
+    "launcher_port": 8766,
+    "location": "delivered privately via chat; original verified sources retained in private Drive"
+  },
+  "playability": {
+    "prior_ci": 52884015610,
+    "prior_ci_result": "local HTTP login smoke PASS on same exact tree",
+    "new_local_browser_test": "blocked by administrator localhost policy",
+    "full_gameplay_and_persistence": "not tested"
+  },
+  "production_modified": false,
+  "public_binary_redistribution": false
+}
