@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "scope": "independent private development baseline",
+  "source_commit": "572f5938ee99b45c1d239b077daf757cf1fbe3b4",
+  "source_tree": "973acf19ab796a0c191fb3de139d698c86452d35",
+  "local_repository": {
+    "branch": "development",
+    "head": "47724b8169f4ed8f4bf57128bc68955889d9bc86",
+    "tree": "72ac57ec1c7299233b89e788511036a5c8f3b6f5",
+    "original_files": 1951,
+    "remote_count": 0,
+    "clean": true,
+    "bundle": {
+      "filename": "MHGH_R5_Development.bundle",
+      "bytes": 108319103,
+      "sha256": "702af04601cf9cb557f0f19da6ce7b3c27139b6aba6cbd591dd681250868b2d6",
+      "verify": "PASS; complete history",
+      "delivery": "private chat only"
+    }
+  },
+  "persistent_drive": {
+    "folder": "MHGH_PRIVATE_DEVELOPMENT",
+    "source_zip": "MHGH_R5_Editable_Source.zip",
+    "bytes": 109783781,
+    "sha256": "41e8ce88cda7639f271d3781eb0963341116d9d8837c3a0970d0e1e56f1831b5",
+    "private_verified": true,
+    "original_native_archives_retained": true,
+    "bundle_upload": "blocked by local-file connector reference restriction"
+  },
+  "playability": {
+    "loopback_http": 200,
+    "prior_ci": 52884015610,
+    "prior_result": "local HTTP login smoke PASS on identical source tree",
+    "new_browser": "ERR_BLOCKED_BY_ADMINISTRATOR",
+    "full_gameplay": "not tested"
+  },
+  "private_github_repo": "not created; connector lacks repository creation action",
+  "public_source_published": false,
+  "production_head": "d2e76c8979914d46c3f1efcd1d0d8b9a8d0ac935"
+}
