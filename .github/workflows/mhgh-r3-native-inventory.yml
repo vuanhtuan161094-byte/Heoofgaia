@@ -1,0 +1,34 @@
+name: MHGH R3 native resource inventory
+on:
+  push:
+    branches:
+      - research/mhgh-source-recovery-r1-20261230
+    paths:
+      - .github/workflows/mhgh-r3-native-inventory.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: research/mhgh
+          persist-credentials: false
+          submodules: false
+      - name: Acquire verified 2.5.5 only
+        run: python3 research/mhgh/acquire_client.py 2.5.5 "$RUNNER_TEMP/mhgh-r3"
+      - name: Inspect APK and OBB static inventory
+        run: python3 research/mhgh/native_inventory.py "$RUNNER_TEMP/mhgh-r3/MHGH-2.5.5.xapk" --out "$RUNNER_TEMP/mhgh-r3-report/native-inventory.json"
+      - name: Retain metadata only
+        uses: actions/upload-artifact@v4
+        with:
+          name: mhgh-r3-native-inventory
+          path: ${{ runner.temp }}/mhgh-r3-report/native-inventory.json
+          if-no-files-found: error
+          retention-days: 14
+      - name: Remove temporary client
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/mhgh-r3"
