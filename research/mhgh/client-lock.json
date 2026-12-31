@@ -6,7 +6,8 @@
       "version": "2.5.5",
       "size_mb": 600.1,
       "sha256_reported": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
-      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download"
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download",
+      "direct_url": "https://d.apkpure.net/b/XAPK/mobi.mgh.mong.daihiep?version=latest"
     },
     {
       "version": "2.5.2",
@@ -23,8 +24,9 @@
     {
       "version": "2.4.0",
       "size_mb": 490.5,
-      "sha256_reported": null,
-      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download/2.4.0"
+      "sha256_reported": "038b7ef4de7b8cb67d5ec97b4c25b60bbc9b4be4b3a78398558b2d055187b8d1",
+      "url": "https://apkpure.net/vn/m%E1%BB%99ng-huy%E1%BB%85n-giang-h%E1%BB%93/mobi.mgh.mong.daihiep/download/2.4.0",
+      "direct_url": "https://d.apkpure.net/b/XAPK/mobi.mgh.mong.daihiep?versionCode=51"
     }
   ],
   "upstream_commit": "572f5938ee99b45c1d239b077daf757cf1fbe3b4",
