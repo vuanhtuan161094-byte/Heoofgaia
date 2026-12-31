@@ -1,10 +1,5 @@
 name: MHGH R2.2 client acquisition
 on:
-  push:
-    branches:
-      - research/mhgh-source-recovery-r1-20261230
-    paths:
-      - .github/workflows/mhgh-r22-client-acquisition.yml
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +10,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        version: ['2.5.5', '2.5.2', '2.5.1', '2.4.0']
+        version: ['2.5.5']
     steps:
       - uses: actions/checkout@v4
         with:

@@ -1,0 +1,66 @@
+{
+  "scope": "2.5.5 only",
+  "verified_ci": {
+    "run": 52884415170,
+    "job": 163720813527,
+    "conclusion": "success",
+    "date": "2026-12-31",
+    "commit": "04f9360dbc133c0ff8e71e1d511e3eef02354dfc"
+  },
+  "download_receipt": {
+    "version": "2.5.5",
+    "sha256": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
+    "bytes": 629239671,
+    "apk_checks": [
+      {
+        "package_line": "package: name='mobi.mgh.mong.daihiep' versionCode='83' versionName='2.5.5' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'",
+        "certificates": [
+          "V3.0 Signer: certificate SHA-256 digest: 85f52c1402cdecac843d346591a4b8ca20dc8ea90c1b7622653676ad73e28e39",
+          "V3.0 Signer: certificate SHA-1 digest: e2483d73262add13fcba15633ddad5dacac3be0b",
+          "Source Stamp Signer: certificate SHA-256 digest: 3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+          "Source Stamp Signer: certificate SHA-1 digest: b1af3a0bf998aeede1a8716a539e5a59da1d86d6"
+        ]
+      }
+    ],
+    "archive_entries": 4,
+    "obb_entries": [
+      {
+        "name": "Android/obb/mobi.mgh.mong.daihiep/main.83.mobi.mgh.mong.daihiep.obb",
+        "bytes": 528805401
+      }
+    ]
+  },
+  "archive_receipt": {
+    "file": "MHGH-2.5.5.xapk",
+    "bytes": 629239671,
+    "sha256": "8c4f7974a301fed31694fe891866686aa05dee7b9873472ac6d15961856f068d",
+    "entries": 4,
+    "extensions": {
+      ".apk": 1,
+      ".png": 1,
+      ".obb": 1,
+      ".json": 1
+    },
+    "native_markers": [
+      "mobi.mgh.mong.daihiep.apk",
+      "Android/obb/mobi.mgh.mong.daihiep/main.83.mobi.mgh.mong.daihiep.obb"
+    ],
+    "xapk_declared_package": "mobi.mgh.mong.daihiep",
+    "xapk_declared_version": "2.5.5",
+    "matches_reported_hash_version": "2.5.5"
+  },
+  "retention": "Temporary runner binary removed after verification; no persisted APK or XAPK or Drive copy.",
+  "upstream": {
+    "commit": "572f5938ee99b45c1d239b077daf757cf1fbe3b4",
+    "run": 52884015610,
+    "files": 1951,
+    "bytes": 111342150,
+    "local_http_login_smoke": "PASS",
+    "retention": "Pinned submodule, temporary runner checkout; persistent editable clone not yet materialized."
+  },
+  "excluded_versions": [
+    "2.4.0",
+    "2.5.1",
+    "2.5.2"
+  ]
+}
